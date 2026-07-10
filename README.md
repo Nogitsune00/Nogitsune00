@@ -49,7 +49,15 @@ Além de trabalhar desenvolvendo códigos tenho alguns projetos visuais, sinta-s
 
 ##
 
-<!--
 ### 📫 Entre em contato comigo
+
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:analuisa062007@gmail.com)
+<a href="https://www.linkedin.com/in/ana-lu%C3%ADsa-oliveira-52a07329b/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="linkedin logo" />
+  </a>
+
+
+<!--
+
 
 -->
